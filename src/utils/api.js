@@ -1,12 +1,22 @@
 import axios from "axios";
 import dayjs from "dayjs";
 import { toast } from "react-toastify";
+import hardcodedProperties from "./hardcodedProperties";
 
 export const api = axios.create({
   baseURL: "https://locopro-server.vercel.app/api" ,
 });
 
+// TEMPORARY: the live backend is returning 500s on /residency/allresd,
+// so property listings are served from a local hardcoded dataset for now.
+// Swap USE_HARDCODED_PROPERTIES to false once the server is fixed.
+const USE_HARDCODED_PROPERTIES = true;
+
 export const getAllProperties = async () => {
+  if (USE_HARDCODED_PROPERTIES) {
+    return hardcodedProperties;
+  }
+
   try {
     const response = await api.get("/residency/allresd", {
       timeout: 10 * 1000,
@@ -23,6 +33,12 @@ export const getAllProperties = async () => {
 };
 
 export const getProperty = async (id) => {
+  if (USE_HARDCODED_PROPERTIES) {
+    const match = hardcodedProperties.find((p) => p.id === id);
+    if (!match) throw new Error("Property not found");
+    return match;
+  }
+
   try {
     const response = await api.get(`/residency/${id}`, {
       timeout: 10 * 1000,

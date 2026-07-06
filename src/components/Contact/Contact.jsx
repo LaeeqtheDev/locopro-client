@@ -81,7 +81,7 @@ const Contact = () => {
         {/* right side */}
         <div className="flexEnd c-right">
           <div className="image-container">
-            <img src="./contact.jpg" alt="Contact" />
+            <img src="/contact.jpg" alt="Contact" />
           </div>
         </div>
       </div>

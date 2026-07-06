@@ -1,9 +1,18 @@
 import "./Hero.css";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import CountUp from "react-countup";
 import { motion } from "framer-motion";
 import SearchBar from "../SearchBar/SearchBar";
 
 const Hero = () => {
+  const [search, setSearch] = useState("");
+  const navigate = useNavigate();
+
+  const handleSearch = () => {
+    navigate("/properties", { state: { filter: search } });
+  };
+
   return (
     <section className="hero-wrapper">
       <div className="paddings innerWidth flexCenter hero-container">
@@ -29,7 +38,7 @@ const Hero = () => {
             <span>Forget all difficulties in finding a residence for you</span>
           </div>
 
-          <SearchBar />
+          <SearchBar filter={search} setFilter={setSearch} onSearch={handleSearch} />
 
           <div className="flexCenter stats">
             <div className="flexColCenter stat">
@@ -58,7 +67,7 @@ const Hero = () => {
         {/* right side */}
         <div className="flexCenter hero-right">
           <div className="image-container">
-            <img src="./hero-image1.png" alt="houses" />
+            <img src="/hero-image1.png" alt="houses" />
           </div>
         </div>
       </div>

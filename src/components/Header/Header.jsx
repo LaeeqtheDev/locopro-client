@@ -28,7 +28,7 @@ const Header = () => {
     <section className="h-wrapper" style={{ background: headerColor }}>
       <div className="flexCenter innerWidth paddings h-container">
         <Link to="/">
-          <img src="./logo1.png" alt="logo" width={120} />
+          <img src="/logo1.png" alt="logo" width={120} />
         </Link>
         <OutsideClickHandler onOutsideClick={() => setMenuOpened(false)}>
           <div className="flexCenter h-menu" style={getMenuStyles(menuOpened)}>

@@ -1,7 +1,18 @@
-.c-container{
+.companies-container{
     justify-content: space-around;
     gap: 1rem;
 }
-.c-container>img{
+.c-caption{
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-size: 0.85rem;
+    text-align: center;
+}
+.c-logos{
+    justify-content: space-around;
+    gap: 1rem;
+    opacity: 0.7;
+}
+.c-logos>img{
     width: 9rem;
 }
