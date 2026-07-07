@@ -1,5 +1,4 @@
 import React from "react";
-import Companies from "../components/Companies/Companies";
 import Contact from "../components/Contact/Contact";
 import GetStarted from "../components/GetStarted/GetStarted";
 import Hero from "../components/Hero/Hero";
@@ -10,13 +9,9 @@ import PriceCal from "../components/PriceCal/PriceCal";
 const Website = () => {
   return (
     <div className="App">
-      <div>
-        <div className="white-gradient" />
-        <Hero />
-      </div>
-      <Companies />
-      <Value />
+      <Hero />
       <Residencies />
+      <Value />
       <PriceCal />
       <Contact />
       <GetStarted />

@@ -8,7 +8,7 @@ const [headerColor, setHeaderColor] = useState(false)
       if (window.scrollY > 8) {
         setHeaderColor("#302e2e")
       } else {
-        setHeaderColor("none");
+        setHeaderColor("#1f3e72");
       }
     }
     window.addEventListener("scroll", handleScroll);
