@@ -1,19 +1,16 @@
-.properties-container{
-    gap: 2rem;
-}
-.properties-container .search-bar{
-    width: clamp(12rem, 100%, 28rem);
-    border-radius: 30px;
-    border: 1px solid rgba(120, 120, 120, 0.374);
-    flex-wrap: nowrap;
-}
+@import "../../components/Residencies/Residencies.css";
 
-.properties-container .search-bar .button{
-    border-radius: 30px;
-    font-size: 12px;
-    padding: 10px 15px;
+.properties-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  padding-bottom: 5rem;
 }
-
-.properties-container .search-bar input{
-    width: 70%;
+.properties-container .search-bar {
+  max-width: 40rem;
+  border: 1.5px solid #ccd3e0;
+}
+.properties-container .properties {
+  padding: 0;
 }

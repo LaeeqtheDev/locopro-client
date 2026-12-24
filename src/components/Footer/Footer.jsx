@@ -7,7 +7,7 @@ const Footer = () => {
     <div className="f-wrapper">
       <div className="paddings innerWidth flexCenter f-container">
         <div className="flexColStart f-left">
-          <img src="/logo1.png" alt="logo" width={120} loading="lazy" />
+          <img src="/logo.webp" alt="LocoPro" width={120} height={53} loading="lazy" />
           <span className="secondaryText">
             Our vision is to make everyone's
             <br />

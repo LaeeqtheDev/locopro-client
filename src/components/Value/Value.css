@@ -1,11 +1,18 @@
 .v-container .image-container {
-  border: 8px solid rgb(232 232 232 / 93%);
+  border: none;
+  border-radius: 24px;
+  max-height: 40rem;
+}
+.v-container {
+  column-gap: 4.5rem;
+  flex-wrap: nowrap;
 }
 .v-container > div {
   flex: 1;
+  min-width: 0;
 }
 .v-right {
-  gap: 0.5rem;
+  gap: 1rem;
 }
 .accordion {
   margin-top: 2rem;
@@ -14,14 +21,14 @@
 .accordionItem {
   background: white;
   border: 0.8px solid rgba(128, 128, 128, 0.143);
-  border-radius: 8px;
+  border-radius: 16px;
   overflow: hidden;
   margin-bottom: 20px;
 }
 
 .accordionItem.expanded {
   box-shadow: var(--shadow);
-  border-radius: 6px;
+  border-radius: 16px;
 }
 .accordionButton {
   background: white;
