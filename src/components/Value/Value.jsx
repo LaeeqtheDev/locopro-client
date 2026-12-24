@@ -19,17 +19,14 @@ const Value = () => {
       <div className="paddings innerWidth flexCenter v-container">
         <div className="v-left">
           <div className="image-container">
-            <img src="/value1.png" alt="" />
+            <img src="/homes/entrance.webp" alt="" width="900" height="1080" loading="lazy" />
           </div>
         </div>
 
         <div className="flexColStart v-right">
-          <span className="orangeText">Our Value</span>
-          <span className="primaryText">Value We Give to You</span>
+          <h2 className="primaryText">Less searching, more visiting</h2>
           <span className="secondaryText">
-            We're always ready to help by providing the best service for you.
-            <br />
-            We believe a good place to live can make your life better.
+            Everything you need to choose a home is on its page, before you leave yours.
           </span>
 
           <Accordion

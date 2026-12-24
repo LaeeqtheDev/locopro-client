@@ -2,10 +2,12 @@
   --primary: #1f3e72;
   --secondary: rgba(255, 255, 255, 0.78);
   --black: #131110;
-  --blue-gradient: linear-gradient(97.05deg, #4066ff 3.76%, #2949c6 100%);
+  --blue-gradient: #1f3e72;
   --orange-gradient: linear-gradient(270deg, #ffb978 0%, #ff922d 100%);
   --blue: #4066ff;
   --lightBlue: #eeeeff;
+  --muted: #566077;
+  --orange: #ef7d12;
   --shadow: 0px 23px 21px -8px rgba(136, 160, 255, 0.25);
 }
 
@@ -19,7 +21,7 @@
 .wrapper{
   background-color: white;
 }
-a {
+body a {
   color: inherit;
   text-decoration: none;
 }
@@ -72,16 +74,19 @@ a {
 .primaryText {
   color: #1f3e72;
   font-weight: bold;
-  font-size: 2rem;
+  font-size: clamp(2rem, 3.6vw, 3.1rem);
+  letter-spacing: -0.04em;
+  line-height: 1.08;
 }
 
 .secondaryText {
-  color: rgb(140 139 139);
-  font-size: 0.9rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.55;
 }
 .orangeText {
-  color: orange;
-  font-size: 1.5rem;
+  color: #b45309;
+  font-size: 1.1rem;
   font-weight: 600;
 }
 
@@ -106,9 +111,6 @@ a {
 }
 
 @media (max-width: 640px) {
-  .primaryText {
-    font-size: 1.5rem;
-  }
   .orangeText {
     font-size: 1.2rem;
   }
@@ -116,14 +118,25 @@ a {
 
 .button {
   font-weight: 500;
-  padding: 0.6rem 1.4rem;
+  padding: 0.7rem 1.6rem;
   color: white;
   background: var(--blue-gradient);
   border: none;
-  border-radius: 4px;
-  transition: all 300ms ease-in;
+  border-radius: 12px;
+  transition: background 200ms ease;
 }
 .button:hover {
   cursor: pointer;
-  transform: scale(1.1);
+  background: #142a52;
+}
+/* Bootstrap is only here for the cost calculator. Its blue is not ours. */
+body .btn-primary,
+body .btn-primary:hover {
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+}
+body a.button {
+  color: white;
 }

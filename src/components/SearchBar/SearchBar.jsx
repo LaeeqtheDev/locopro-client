@@ -1,22 +1,30 @@
-import React from 'react'
-import { HiLocationMarker } from 'react-icons/hi'
+import React from "react";
+import { HiLocationMarker } from "react-icons/hi";
+import "./SearchBar.css";
 
 const SearchBar = ({ filter, setFilter, onSearch }) => {
   return (
-    <div className="flexCenter search-bar">
-      <HiLocationMarker color="var(--blue)" size={25} />
+    <form
+      className="search-bar"
+      role="search"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (onSearch) onSearch();
+      }}
+    >
+      <HiLocationMarker className="search-pin" size={24} aria-hidden="true" />
       <input
-        placeholder="Search by title/city/country..."
+        placeholder="Area or type of home"
+        aria-label="Search by area, city or type of home"
         type="text"
         value={filter}
         onChange={(e) => setFilter(e.target.value)}
-        onKeyDown={(e) => e.key === 'Enter' && onSearch && onSearch()}
       />
-      <button className="button" onClick={() => onSearch && onSearch()}>
+      <button className="button" type="submit">
         Search
       </button>
-    </div>
-  )
-}
+    </form>
+  );
+};
 
-export default SearchBar
+export default SearchBar;

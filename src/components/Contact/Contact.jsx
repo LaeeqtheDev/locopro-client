@@ -10,11 +10,9 @@ const Contact = () => {
       <div className="paddings innerWidth flexCenter c-container">
         {/* left side */}
         <div className="flexColStart c-left">
-          <span className="orangeText">Our Contact Us</span>
-          <span className="primaryText">Easy to contact us</span>
+          <h2 className="primaryText">Talk to a person</h2>
           <span className="secondaryText">
-            We are always ready to help by providing the best services for you. We
-            believe a good place to live can make your life better.
+            Ask about a home, a price or a visit. Pick whichever way suits you.
           </span>
 
           <div className="flexColStart contactModes">
@@ -81,7 +79,7 @@ const Contact = () => {
         {/* right side */}
         <div className="flexEnd c-right">
           <div className="image-container">
-            <img src="/contact.jpg" alt="Contact" />
+            <img src="/homes/cantilever.webp" alt="" width="960" height="720" loading="lazy" />
           </div>
         </div>
       </div>
