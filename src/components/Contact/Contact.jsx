@@ -43,7 +43,7 @@ const Contact = () => {
                     <span className="secondaryText">0321-452-1281</span>
                   </div>
                 </div>
-                <a href="https://wa.me/03214521281" className="flexCenter button">Chat now</a>
+                <a href="https://wa.me/923214521281" className="flexCenter button">Chat now</a>
               </div>
             </div>
 
